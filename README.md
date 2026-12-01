@@ -174,6 +174,11 @@ adresse IP de visiteur ne part vers un tiers, ce qui rend la page Confidentialit
 exacte et permet un `font-src 'self'` strict. Seul le domaine HelloAsso est
 autorisé, en `frame-src`, pour le formulaire d'adhésion.
 
+L'œil « Afficher / Masquer le mot de passe » vient de kafe-socle (0.19.0, 01/12/2026) :
+`page()` ajoute `<script src="/socle/mot-de-passe.js" defer>` dès que le contenu contient
+un `type="password"` ; les deux fichiers sont copiés dans `public/socle/` (ignoré par git)
+par le `build.command` de `wrangler.jsonc`, donc à chaque `wrangler dev` / `deploy`.
+
 ---
 
 ## Entretien et sauvegarde

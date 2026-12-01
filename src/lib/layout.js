@@ -157,6 +157,10 @@ document.addEventListener('submit',function(e){
  * @param {object} o.env
  * @param {string} [o.classeMain]
  */
+// Oeil « Afficher / Masquer le mot de passe » (kafe-socle, copie dans public/socle
+// au build) : seulement sur les pages qui ont un champ mot de passe.
+const SCRIPT_OEIL = '<script src="/socle/mot-de-passe.js" defer></script>';
+
 export function page(o) {
   const { titre, titreComplet = '', description = '', contenu, variante = 'public',
           user = null, chemin = '/', env, classeMain = '', canonique = '', jsonLd = '' } = o;
@@ -205,6 +209,7 @@ ${entete}${barre}
 ${basDePage}
 ${SCRIPT_MENU}
 ${prive ? '' : '<script src="/consentement.js" defer></script>'}
+${contenu.includes('type="password"') ? SCRIPT_OEIL : ''}
 </body>
 </html>`;
 }
