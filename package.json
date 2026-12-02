@@ -17,6 +17,7 @@
     "wrangler": "^4.127.1"
   },
   "dependencies": {
+    "esbuild": "^0.28.2",
     "kafe-socle": "github:KafeStudio-dev/kafe-socle#v0.19.0"
   }
 }

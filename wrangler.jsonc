@@ -19,9 +19,9 @@
   // des routes le desactive sinon d'office, ce qui coupe le site tant que le
   // nouveau domaine n'est pas propage. A repasser a false une fois la
   // transition terminee, pour n'exposer qu'une seule adresse.
-  // Copie l'oeil du mot de passe de kafe-socle dans public/socle (ignore par git).
+  // Copie l'oeil du mot de passe de kafe-socle dans public/socle, sans aucun commentaire (tools/socle-public.mjs, ignore par git).
   "build": {
-    "command": "node node_modules/kafe-socle/bin/copier.mjs public/socle mot-de-passe.css mot-de-passe.js"
+    "command": "node tools/socle-public.mjs public/socle mot-de-passe.css mot-de-passe.js"
   },
 
   "workers_dev": true,
